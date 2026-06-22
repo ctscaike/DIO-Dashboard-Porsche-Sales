@@ -17,8 +17,8 @@ Transformar dados pré-processados das vendas da Porsche em um dashboard visual 
 
 | Arquivo/Página                                      | Descrição                                    |
 |----------------------------------------------------|----------------------------------------------|
-| `porsche_database_sanitized.xlsx` (./porsche_database_sanitized.xlsx)       | Dados originais de vendas.                    |
-| `porsche_database_sanitized_v2.xlsx` (./porsche_database_sanitized_v2.xlsx) | Dados tratados com colunas removidas.        |
+| [`porsche_database_sanitized.xlsx`] (./porsche_database_sanitized.xlsx)       | Dados originais de vendas.                    |
+| [`porsche_database_sanitized_v2.xlsx`] (./porsche_database_sanitized_v2.xlsx) | Dados tratados com colunas removidas.        |
 | [Dashboard Web](https://ctscaike.github.io/DIO-Dashboard-Porsche-Sales/)     | Página web gerada com IA baseada nos dados tratados. |
 
 ## 💡 Aprendizados
